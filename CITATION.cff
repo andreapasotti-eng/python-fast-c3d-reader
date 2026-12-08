@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Python Fast C3D Reader"
+authors:
+  - family-names: "Pasotti"
+    given-names: "Andrea"
+abstract: >-
+  High-performance pure Python and NumPy binary reader for C3D motion capture files
+  with vectorized structured dtypes, memory-mapped I/O support, and lightweight parameter parsing.
+keywords:
+  - c3d
+  - motion-capture
+  - biomechanics
+  - numpy
+  - python
+license: MIT
+repository-code: "https://github.com/andreapasotti-eng/python-fast-c3d-reader"

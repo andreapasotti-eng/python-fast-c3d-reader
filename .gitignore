@@ -1,0 +1,31 @@
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Experimental, clinical, and binary data (excluded for privacy and size)
+*.c3d
+*.mat
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.h5
+*.db
+
+# Figures and media (track only generated benchmark charts in docs/)
+*.png
+!docs/*.png
+*.jpg
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
